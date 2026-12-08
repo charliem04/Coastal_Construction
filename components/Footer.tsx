@@ -89,9 +89,18 @@ export function Footer() {
       </div>
 
       <div className="footer-legal">
-        <p>
-          &copy; {year} {f.line}
-        </p>
+        <div>
+          <p>
+            &copy; {year} {f.line}
+          </p>
+          {/* Builder credit. Plain followed link: keep rel to noopener only. */}
+          <p className="footer-credit">
+            Website by{" "}
+            <a href="https://digitalhaptics.dev/" target="_blank" rel="noopener">
+              Digital Haptics
+            </a>
+          </p>
+        </div>
         <span className="footer-legal-links">
           <Link href="/guides">{f.guides}</Link>
           <Link href="/privacy">{f.privacy}</Link>

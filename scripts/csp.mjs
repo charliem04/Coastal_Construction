@@ -99,6 +99,7 @@ const LINK_ONLY = new Set([
   "https://radar.weather.gov", // fallback link if the live radar fails
   "https://msc.fema.gov",
   "https://www.ready.gov",
+  "https://digitalhaptics.dev", // "Website by" credit in the footer
   // Framework strings baked into React/Next error messages.
   "https://nextjs.org",
   "https://react.dev",
