@@ -1615,6 +1615,9 @@
   .footer-legal {
     @apply mx-auto mt-10 flex max-w-wide flex-wrap items-center justify-between gap-3 border-t border-surface-800 pt-5 text-sm text-gray-400;
   }
+  .footer-credit {
+    @apply mt-1;
+  }
 
   @media (max-width: 1100px) {
     .footer-grid {
